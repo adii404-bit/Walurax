@@ -1,0 +1,9 @@
+.DS_Store
+mac-app/dist/
+mac-app/.build/
+website/
+deploy/
+marketing/
+github-public/
+DEPLOY_HOME_SERVER.md
+*.log
