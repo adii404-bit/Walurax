@@ -22,9 +22,15 @@
 
 ## Why Walurax?
 
-macOS never had a lightweight, native equivalent to Wallpaper Engine. Most alternatives are heavy Electron wrappers or only loop plain videos.
+| | Walurax |
+|---|---|
+| Platform | Native macOS (Swift), no Electron or web wrapper |
+| Price | Free and open source |
+| Performance | ~1% CPU at 4K / 60 FPS on M-series devices |
+| Extras | 16 free-drag glass widgets and borderless music visualizers built in |
 
-**Walurax** is written natively in Swift for macOS—living quietly in your menu bar with **~1% CPU usage**, **<110 MB RAM**, and **0% GPU** whenever an app goes fullscreen or your display sleeps.
+Most live wallpaper tools are either Windows-only, paid, or limit you to one wallpaper
+with no desktop widgets. Walurax is a single free app that covers all three.
 
 ---
 
